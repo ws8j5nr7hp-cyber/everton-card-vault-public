@@ -384,7 +384,7 @@ if(['https:','http:'].includes(location.protocol)){refreshReview();setInterval(r
   if(left<=0){btn.remove();joke.remove();document.removeEventListener('visibilitychange',expire);window.removeEventListener('pageshow',expire);return}
   timer=setTimeout(expire,Math.min(left,86400000));
  }
- btn.onclick=()=>{if(Date.now()>=end)return expire();joke.hidden=!joke.hidden;joke.style.display=joke.hidden?'none':'block';btn.setAttribute('aria-expanded',String(!joke.hidden))};
+ btn.onclick=()=>{if(Date.now()>=end)return expire();joke.hidden=!joke.hidden;joke.style.display=joke.hidden?'none':'block';btn.setAttribute('aria-expanded',String(!joke.hidden));if(!joke.hidden)track('open-28-29','28/29 · Krokhol')};
  document.addEventListener('visibilitychange',expire);window.addEventListener('pageshow',expire);expire()
 })();
 </script><script data-goatcounter="https://evertoncardvault.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
